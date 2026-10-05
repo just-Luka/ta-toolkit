@@ -1,0 +1,54 @@
+{
+  "name": "market-ta-toolkit",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript toolkit for market analysis: technical indicators, performance statistics and trade calculators.",
+  "license": "MIT",
+  "author": "just-Luka",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/just-Luka/ta-toolkit.git"
+  },
+  "homepage": "https://github.com/just-Luka/ta-toolkit#readme",
+  "bugs": {
+    "url": "https://github.com/just-Luka/ta-toolkit/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "keywords": [
+    "technical-analysis",
+    "indicators",
+    "trading",
+    "rsi",
+    "macd",
+    "ema",
+    "bollinger-bands",
+    "atr",
+    "finance",
+    "typescript"
+  ],
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
