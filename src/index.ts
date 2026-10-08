@@ -4,4 +4,5 @@ export * from "./momentum.js";
 export * from "./volatility.js";
 export * from "./volume.js";
 export * from "./trend.js";
+export * from "./stats.js";
 export { highest, lowest } from "./util.js";
